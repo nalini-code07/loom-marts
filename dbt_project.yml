@@ -14,3 +14,4 @@ models:
   loom_marts:
     marts:
       +materialized: table
+# Loom marts project configuration
