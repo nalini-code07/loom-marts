@@ -1,0 +1,11 @@
+
+    
+    
+    truncate table "loom"."main"."stg_operators";
+    -- dbt seed --
+    
+          COPY "loom"."main"."stg_operators" FROM 'C:\Users\ADMIN\AutonomousLearning\_projects\Trainee-DBT-Engineer-Path-ojrov9\dbt-for-data-transformation-unit-baf401ba81f6\seeds\stg_operators.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  

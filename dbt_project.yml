@@ -1,0 +1,16 @@
+name: loom_marts
+version: "1.0.0"
+config-version: 2
+profile: loom_marts
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+flags:
+  send_anonymous_usage_stats: false
+
+models:
+  loom_marts:
+    marts:
+      +materialized: table

@@ -1,0 +1,7 @@
+loom_marts:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: loom.duckdb
+      threads: 1

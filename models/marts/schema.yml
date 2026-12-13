@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: fct_loom_runs
+    columns:
+      - name: run_id
+        data_tests:
+          - unique
+          - not_null
+      - name: run_rank
+        data_tests:
+          - not_null
+
+  - name: dim_operators
+    columns:
+      - name: operator_id
+        data_tests:
+          - unique
+          - not_null
+      - name: active_flag
+        data_tests:
+          - not_null

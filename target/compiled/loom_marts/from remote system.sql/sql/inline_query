@@ -1,0 +1,1 @@
+select operator_id, last_active_date, days_since_last_active, active_flag from "loom"."main"."dim_operators" order by operator_id
